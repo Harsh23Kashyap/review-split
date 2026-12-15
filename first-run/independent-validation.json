@@ -1,0 +1,9 @@
+{
+  "arithmetic": "Independent exact fractions; all row contributions, scores, intervals, decisions and summaries checked.",
+  "cases": 5670,
+  "passed": true,
+  "primary_cases": 1215,
+  "products": 2,
+  "scope": "Same finite authored model; no external or empirical validation.",
+  "types_per_case": 16
+}

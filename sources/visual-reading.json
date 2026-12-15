@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "paper_sha256": "0d8623e4987286f064e0ae006dc428170af9fc7d60907b5e14c506eeefa446a6",
+  "figures_read": 22,
+  "tables_read": 9,
+  "extra_equation_pages": [
+    47,
+    48,
+    50,
+    51,
+    62
+  ],
+  "date": "2026-12-15",
+  "method": "Native Chrome PDF screenshots via cua_repl; thumbnail navigation; full-page fit61percent, restored100percent observed.",
+  "scope": "All22numbered figures and9tables actually visually read; text read to EOF separately. Not a claim to visually inspect all83pages."
+}

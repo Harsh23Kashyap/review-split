@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "file": "cases.jsonl",
+      "byte_equal": true,
+      "sha256": "b7b739894d564fdaa18915ad967dbbddd3c68236dd3bbd5f789332db1fd6691b"
+    },
+    {
+      "file": "summary.json",
+      "byte_equal": true,
+      "sha256": "84c4bacc1bfaa5916921598104166855aa119818f606c5846997518a592deb52"
+    },
+    {
+      "file": "terminal.json",
+      "byte_equal": true,
+      "sha256": "6798e73231ba8a257d9d221ba8622ddf6411042301abdba21cbc6c6958b93f35"
+    },
+    {
+      "file": "independent-validation.json",
+      "byte_equal": true,
+      "sha256": "75f0401eddbe07e0deca10b038519e4f10d369810bfcd7eb59d8bd5a1f250175"
+    }
+  ],
+  "scientific_seals_unchanged": 11,
+  "scope": "Full CPU repeat and independent scalar checker; exact byte equality for scientific outputs, excludes started-head/timing metadata."
+}

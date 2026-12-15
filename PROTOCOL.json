@@ -1,0 +1,48 @@
+{
+  "version": "two-stage-review-v1",
+  "date": "2026-12-15",
+  "protocol_md_sha256": "872bf920c94fe3f1f645c0f92a4b75c8af9c0478e5e0409296aa466b8325b3e5",
+  "source_pdf_sha256": "0d8623e4987286f064e0ae006dc428170af9fc7d60907b5e14c506eeefa446a6",
+  "cases": 5670,
+  "primary_cases": 1215,
+  "quality_gaps": [
+    "-1",
+    "-1/2",
+    "0",
+    "1/2",
+    "1"
+  ],
+  "amplitudes": [
+    "1/4",
+    "3/4",
+    "5/4"
+  ],
+  "dependence": [
+    "independent",
+    "common",
+    "opposed"
+  ],
+  "price_gaps": [
+    "-1/2",
+    "0",
+    "1/2"
+  ],
+  "responses": [
+    "complete",
+    "stratum",
+    "extremity",
+    "positive",
+    "negative",
+    "support_hole",
+    "silent"
+  ],
+  "purchase_regimes": [
+    "informed",
+    "random"
+  ],
+  "arithmetic": "exact fractions; no numeric decision tolerance",
+  "primary": "mean calibrated minus panel_mean absolute two-product population-star error on informed extremity/positive/negative cases",
+  "scope": "Finite authored expectation census, no field trial, sampling CI or current journal reproduction",
+  "no_gpu": true,
+  "no_outreach": true
+}

@@ -1,0 +1,13 @@
+{
+  "PROTOCOL.md": "872bf920c94fe3f1f645c0f92a4b75c8af9c0478e5e0409296aa466b8325b3e5",
+  "PROTOCOL.json": "d9ec3918ca6af10e195221d1a71487437d65fa29992dcf8b360f10e7bd7531d5",
+  "run_study.py": "54ab292ddd8f863ad2ff5161d3388f1a5f73b1dc86791cef56c61005dbd0cc38",
+  "check_study.py": "f3b3efc8a7d1f9fd5383d524925c8440403fe697cbce1cfa951b16156a1d7f35",
+  "preflight.py": "25939c19bab2fe4aa830ac56fae62c0e0d0dcc628a3201698d0a485b99de3731",
+  "FINAL_PREFLIGHT.json": "b2cff237c629badf5a3ce4a5209224c3e0d4c8d9cc4793dc07a2ea1bafa39579",
+  "sources/visual-reading.json": "6b11b8a647e3f5990f0d245f850c8c2973ea4b8e0673a436633f9d974285135a",
+  "first-run/cases.jsonl": "b7b739894d564fdaa18915ad967dbbddd3c68236dd3bbd5f789332db1fd6691b",
+  "first-run/summary.json": "84c4bacc1bfaa5916921598104166855aa119818f606c5846997518a592deb52",
+  "first-run/terminal.json": "6798e73231ba8a257d9d221ba8622ddf6411042301abdba21cbc6c6958b93f35",
+  "first-run/independent-validation.json": "75f0401eddbe07e0deca10b038519e4f10d369810bfcd7eb59d8bd5a1f250175"
+}

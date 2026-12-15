@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "phase": "Invariant-only preflight before first scored census; no primary outcomes evaluated",
+  "source_gate_complete": true,
+  "census_count": 5670,
+  "control_cases_checked": 4,
+  "source_anchor_mean": [
+    1,
+    2
+  ],
+  "source_anchor_variance": [
+    1,
+    0
+  ],
+  "source_anchor_note": "2019PDF prints1/4forfirstvariance; exact arithmetic of its specified shocks gives1. Version-specific caution, not currentjournalcorrection.",
+  "calibration_names": [
+    "F",
+    "any",
+    "g",
+    "group",
+    "observed",
+    "sum"
+  ],
+  "runner_sha256": "54ab292ddd8f863ad2ff5161d3388f1a5f73b1dc86791cef56c61005dbd0cc38",
+  "checker_sha256": "f3b3efc8a7d1f9fd5383d524925c8440403fe697cbce1cfa951b16156a1d7f35",
+  "protocol_sha256": "d9ec3918ca6af10e195221d1a71487437d65fa29992dcf8b360f10e7bd7531d5",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "device": "CPU stdlib only; no model/MPS use"
+}

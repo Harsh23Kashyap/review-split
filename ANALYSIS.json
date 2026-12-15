@@ -1,0 +1,46 @@
+{
+  "scope": "Post-run descriptive analysis; no protocol, implementation or outputs changed.",
+  "primary_mean_error": {
+    "panel_mean": {
+      "n": 1485553,
+      "d": 17625600,
+      "value": 0.08428382579883806
+    },
+    "calibrated": {
+      "n": 258334958802375739482651839060589208484324797535156982888445764669252370981098306866719,
+      "d": 6237168894227690417320639642132298170307399421975861972681668311843759220839076734080000,
+      "value": 0.04141862488948421
+    }
+  },
+  "primary_nonzero_calibrated_error": 1026,
+  "distinct_primary_panel_worlds": 405,
+  "price_duplicate_note": "Primary panel estimates do not use prices:405distinct panel worlds repeated over3price gaps. All1215prespecified rows remain; no independent-observation or population-CI claim.",
+  "bounds_decisions_by_response": {
+    "complete": 810,
+    "stratum": 0,
+    "extremity": 0,
+    "positive": 0,
+    "negative": 0,
+    "support_hole": 0,
+    "silent": 0
+  },
+  "primary_wrong_ranks": {
+    "panel_mean": 108,
+    "calibrated": 162
+  },
+  "primary_wrong_rank_breakdown": {
+    "panel_mean": {
+      "true_ties": 108,
+      "strict_truth": 0
+    },
+    "calibrated": {
+      "true_ties": 162,
+      "strict_truth": 0
+    }
+  },
+  "primary_paired_rank_changes": {
+    "fixes": 0,
+    "losses": 54
+  },
+  "posthoc_explanatory_case": "-1_1of4_1of4_independent_-1of2_positive_informed"
+}
