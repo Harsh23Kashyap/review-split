@@ -1,5 +1,5 @@
 {
-  "site/app.js": "d801b4c76fe3e969cdfc6b55c1434afdefa0efb1ed314f26919ed9e461fb6d26",
+  "site/app.js": "190a069912ff1ff884f9593b42199d31ce022f98bc52551ca9fadc4d97376af5",
   "site/data/cases/-1_1of4_1of4_common_-1of2_complete_informed.json": "84c56da636bc3628189548ea8541d575764b7f72cd25b1296cc23cf86426e24c",
   "site/data/cases/-1_1of4_1of4_common_-1of2_complete_random.json": "c7edcbd097be9d7943bd01453b75b83a321568a5883e87604e428f57987f97b2",
   "site/data/cases/-1_1of4_1of4_common_-1of2_extremity_informed.json": "3ffa8aa14122adcca1cd7ef72b7c7ca83177bdcb0efb368768ec065e031f8e29",
@@ -5671,12 +5671,13 @@
   "site/data/cases/1of2_5of4_5of4_opposed_1of2_support_hole_informed.json": "ef4464ae52aa494f9f1a61cfde395e101936c63a507ef23b2e4d9276adfc4c7f",
   "site/data/cases/1of2_5of4_5of4_opposed_1of2_support_hole_random.json": "2f1b37b9abff97857d7c213178dcc9b647b3412579c2de3270c8752d1ad7fe34",
   "site/data/index.json": "3fec2a91c6a96ff8c0c3e571b6416900fd93b4fe2067e00f973e0e3543beae9b",
+  "site/favicon.svg": "0cb585747dce5c02fff3c96acd9a859e1205a22576678581aa1d2a51233553a0",
   "site/fonts/bricolage-grotesque-OFL.txt": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba",
   "site/fonts/bricolage-grotesque-SOURCE.txt": "e1695b00cdf450d999f6af2f37d75a500d6f467cd6ceefdc58fae5b8fd31b349",
   "site/fonts/bricolage-grotesque-normal-200-800-75-100-latin.woff2": "9fee080fcc2d2e0ea8c7ce2a58abaa8ba1f40c6e603643327cd5eb6f07db06a8",
   "site/fonts/public-sans-OFL.txt": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac",
   "site/fonts/public-sans-SOURCE.txt": "6b3738b104be39f6631b3fb9b72f6662166e8d56ecf916f46f7943f1bfc3f2f6",
   "site/fonts/public-sans-normal-100-900-latin.woff2": "c1b6da516e0062e9c2f341b3a51dd2d621d946da72f06c6cfe05fd9d2dd8622d",
-  "site/index.html": "1044851e75368e3bd276e7ba10dfe01cab68764f1d9b2a9b684bb5e65c63eca8",
-  "site/style.css": "09c322d2bbfd2bd62250d933b00daddae585d7d1b964c3b0f11e87fdcf0e8158"
+  "site/index.html": "ba6e3e42bab54ad9c95a9b65b410fcb3376444f4b71eb70bbeb4e754a7c2bc49",
+  "site/style.css": "83dfb0b19d835ade8511057ce3a80e047b6eb31b232327d0d56b30b9ebb01bb7"
 }

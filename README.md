@@ -1,6 +1,8 @@
 # Review Split
 
-An interactive two-stage review-selection study after Tommaso Bondi’s *Alone, Together: Product Discovery Through Consumer Ratings*, NET Working Paper19-09 (September30,2019).
+[Open the public review desk](https://harsh23kashyap.github.io/review-split/) · [Read the findings](FINDINGS.md) · [Inspect the protocol](PROTOCOL.json)
+
+An interactive two-stage review-selection study after Tommaso Bondi’s *Alone, Together: Product Discovery Through Consumer Ratings*, NET Working Paper 19-09 (September 30, 2019).
 
 The application makes the population → buyers → voluntary reviewers path visible, compares observed and calibrated panel scores, exposes missing-support failures and identification-bound abstention, and exports exact saved evidence with a separate personal note.
 
@@ -40,6 +42,6 @@ The [2019 NET working paper](https://www.netinst.org/Bondi_19-09.pdf) was read i
 
 ## Interface verification
 
-Native browser checks covered response/settings controls, search/empty recovery/pagination, saved notes/reload/clear/undo, actual exact-case JSON and static HTML downloads, editor Apply/Cancel/reopen/Save, keyboard skip/representative button activation, explicit static motion fallback and workspace animation stop. Deliberate 404/checksum fixtures hid evidence/export and recovered on retry. Phone/tablet fit and390 px, 200% application text scaling across all 3 workspaces were checked after repairing an initial overflow. Named light/dark token contrast pairs were measured. Manual spoken-reader, OS reduced-motion emulation, exhaustive rendered/editor contrast, every animation interruption, full keyboard traversal and external usability remain coverage gaps.
+Native browser checks covered response/settings controls, search/empty recovery/pagination, saved notes/reload/clear/undo, actual exact-case JSON and static HTML downloads, editor Apply/Cancel/reopen/Save, keyboard skip/representative button activation, explicit static motion fallback and workspace animation stop. Deliberate 404/checksum fixtures hid evidence/export and recovered on retry. Phone/tablet fit and 390 px, 200% application text scaling across all 3 workspaces were checked after repairing an initial overflow. Named light/dark token contrast pairs were measured. Manual spoken-reader, OS reduced-motion emulation, exhaustive rendered/editor contrast, every animation interruption, full keyboard traversal and external usability remain coverage gaps.
 
 The presentation editor changes introductory copy locally; computed results remain outside its editable region. Static HTML snapshots contain no application scripts and disable controls. Fonts are self-hosted with source receipts and OFL notices in `site/fonts/`. Notes remain on the device; nothing is submitted.
